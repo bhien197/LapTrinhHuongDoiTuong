@@ -1,0 +1,7 @@
+E:\TH_Laptrinhhuongdoitoung\Lap4-1\Lap4-1\bin\Debug\Lap4-1.exe.config
+E:\TH_Laptrinhhuongdoitoung\Lap4-1\Lap4-1\bin\Debug\Lap4-1.exe
+E:\TH_Laptrinhhuongdoitoung\Lap4-1\Lap4-1\bin\Debug\Lap4-1.pdb
+E:\TH_Laptrinhhuongdoitoung\Lap4-1\Lap4-1\obj\Debug\Lap4-1.csproj.AssemblyReference.cache
+E:\TH_Laptrinhhuongdoitoung\Lap4-1\Lap4-1\obj\Debug\Lap4-1.csproj.CoreCompileInputs.cache
+E:\TH_Laptrinhhuongdoitoung\Lap4-1\Lap4-1\obj\Debug\Lap4-1.exe
+E:\TH_Laptrinhhuongdoitoung\Lap4-1\Lap4-1\obj\Debug\Lap4-1.pdb

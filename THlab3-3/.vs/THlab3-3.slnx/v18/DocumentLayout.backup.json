@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\TH_Laptrinhhuongdoitoung\\THlab3-3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{853AB87F-5580-4C73-98EA-DB07E0485068}|THlab3-3\\THlab3-3.csproj|e:\\th_laptrinhhuongdoitoung\\thlab3-3\\thlab3-3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{853AB87F-5580-4C73-98EA-DB07E0485068}|THlab3-3\\THlab3-3.csproj|solutionrelative:thlab3-3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\TH_Laptrinhhuongdoitoung\\THlab3-3\\THlab3-3\\Program.cs",
+              "RelativeDocumentMoniker": "THlab3-3\\Program.cs",
+              "ToolTip": "E:\\TH_Laptrinhhuongdoitoung\\THlab3-3\\THlab3-3\\Program.cs",
+              "RelativeToolTip": "THlab3-3\\Program.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAUwBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T07:38:56.586Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

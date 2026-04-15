@@ -1,0 +1,14 @@
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\bin\Debug\net10.0\th4.2.exe
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\bin\Debug\net10.0\th4.2.deps.json
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\bin\Debug\net10.0\th4.2.runtimeconfig.json
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\bin\Debug\net10.0\th4.2.dll
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\bin\Debug\net10.0\th4.2.pdb
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\obj\Debug\net10.0\th4.2.GeneratedMSBuildEditorConfig.editorconfig
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\obj\Debug\net10.0\th4.2.AssemblyInfoInputs.cache
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\obj\Debug\net10.0\th4.2.AssemblyInfo.cs
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\obj\Debug\net10.0\th4.2.csproj.CoreCompileInputs.cache
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\obj\Debug\net10.0\th4.2.dll
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\obj\Debug\net10.0\refint\th4.2.dll
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\obj\Debug\net10.0\th4.2.pdb
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\obj\Debug\net10.0\th4.2.genruntimeconfig.cache
+E:\TH_Laptrinhhuongdoitoung\th4.2\th4.2\obj\Debug\net10.0\ref\th4.2.dll

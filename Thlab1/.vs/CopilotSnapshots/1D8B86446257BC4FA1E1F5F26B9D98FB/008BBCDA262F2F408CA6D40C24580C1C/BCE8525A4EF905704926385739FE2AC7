@@ -1,0 +1,31 @@
+﻿using System;
+namespace Tinhtiendien
+    {
+    class Program
+    {
+        const int Muc1 = 100, Muc2 = 150, Muc3 = 300;
+        const int gia1= 2000, gia2= 2500, gia3 = 3000;
+        static void Main()
+        {
+            int sokWh = 0;
+            double sotien = 0;
+                        Console.Write("Nhap so kWh tieu thu: ");
+           sokWh = int.Parse(Console.ReadLine());
+            if (sokWh <= Muc1)
+            {
+                sotien = sokWh * gia1;
+            }
+            else if (sokWh <= Muc2)
+            {
+                sotien = Muc1 * gia1 + (sokWh - Muc1) * gia2;
+            }
+            else if (sokWh <= Muc3)
+            {
+                sotien = Muc1 * gia1 + (Muc2 - Muc1) * gia2 + (sokWh - Muc2) * gia3;
+            }
+            else
+            {
+                sotien = (Muc1 * gia1) + ((Muc2 - Muc1) * gia2) + ((sokWh - Muc2) * gia3)* 1.1;
+            }
+            Console.WriteLine($"So tien phai tra: {sotien} VND");
+        }

@@ -1,0 +1,14 @@
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\bin\Debug\net10.0\THbuoi2.exe
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\bin\Debug\net10.0\THbuoi2.deps.json
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\bin\Debug\net10.0\THbuoi2.runtimeconfig.json
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\bin\Debug\net10.0\THbuoi2.dll
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\bin\Debug\net10.0\THbuoi2.pdb
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\obj\Debug\net10.0\THbuoi2.GeneratedMSBuildEditorConfig.editorconfig
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\obj\Debug\net10.0\THbuoi2.AssemblyInfoInputs.cache
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\obj\Debug\net10.0\THbuoi2.AssemblyInfo.cs
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\obj\Debug\net10.0\THbuoi2.csproj.CoreCompileInputs.cache
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\obj\Debug\net10.0\THbuoi2.dll
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\obj\Debug\net10.0\refint\THbuoi2.dll
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\obj\Debug\net10.0\THbuoi2.pdb
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\obj\Debug\net10.0\THbuoi2.genruntimeconfig.cache
+E:\TH_Laptrinhhuongdoitoung\THbuoi2\THbuoi2\obj\Debug\net10.0\ref\THbuoi2.dll

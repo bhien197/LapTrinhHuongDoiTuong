@@ -1,0 +1,7 @@
+E:\TH_Laptrinhhuongdoitoung\THlab3-3\THlab3-3\bin\Debug\THlab3-3.exe.config
+E:\TH_Laptrinhhuongdoitoung\THlab3-3\THlab3-3\bin\Debug\THlab3-3.exe
+E:\TH_Laptrinhhuongdoitoung\THlab3-3\THlab3-3\bin\Debug\THlab3-3.pdb
+E:\TH_Laptrinhhuongdoitoung\THlab3-3\THlab3-3\obj\Debug\THlab3-3.csproj.AssemblyReference.cache
+E:\TH_Laptrinhhuongdoitoung\THlab3-3\THlab3-3\obj\Debug\THlab3-3.csproj.CoreCompileInputs.cache
+E:\TH_Laptrinhhuongdoitoung\THlab3-3\THlab3-3\obj\Debug\THlab3-3.exe
+E:\TH_Laptrinhhuongdoitoung\THlab3-3\THlab3-3\obj\Debug\THlab3-3.pdb

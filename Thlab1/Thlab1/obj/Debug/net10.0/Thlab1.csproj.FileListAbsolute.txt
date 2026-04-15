@@ -1,0 +1,14 @@
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\bin\Debug\net10.0\Thlab1.exe
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\bin\Debug\net10.0\Thlab1.deps.json
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\bin\Debug\net10.0\Thlab1.runtimeconfig.json
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\bin\Debug\net10.0\Thlab1.dll
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\bin\Debug\net10.0\Thlab1.pdb
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\obj\Debug\net10.0\Thlab1.GeneratedMSBuildEditorConfig.editorconfig
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\obj\Debug\net10.0\Thlab1.AssemblyInfoInputs.cache
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\obj\Debug\net10.0\Thlab1.AssemblyInfo.cs
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\obj\Debug\net10.0\Thlab1.csproj.CoreCompileInputs.cache
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\obj\Debug\net10.0\Thlab1.dll
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\obj\Debug\net10.0\refint\Thlab1.dll
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\obj\Debug\net10.0\Thlab1.pdb
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\obj\Debug\net10.0\Thlab1.genruntimeconfig.cache
+E:\TH_Laptrinhhuongdoitoung\Thlab1\Thlab1\obj\Debug\net10.0\ref\Thlab1.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "THbuoi2/1.0.0": {
+        "runtime": {
+          "THbuoi2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "THbuoi2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\bin\Debug\net10.0\vitrung.deps.json
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\bin\Debug\net10.0\vitrung.dll
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\bin\Debug\net10.0\vitrung.pdb
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\obj\Debug\net10.0\vitrung.GeneratedMSBuildEditorConfig.editorconfig
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\obj\Debug\net10.0\vitrung.AssemblyInfoInputs.cache
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\obj\Debug\net10.0\vitrung.AssemblyInfo.cs
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\obj\Debug\net10.0\vitrung.csproj.CoreCompileInputs.cache
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\obj\Debug\net10.0\vitrung.dll
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\obj\Debug\net10.0\refint\vitrung.dll
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\obj\Debug\net10.0\vitrung.pdb
+E:\TH_Laptrinhhuongdoitoung\vitrung\vitrung\obj\Debug\net10.0\ref\vitrung.dll
